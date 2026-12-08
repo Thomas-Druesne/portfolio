@@ -82,8 +82,8 @@
         </div>
         <div class="skill-card">
           <span class="ico skill-ico" data-icon="sparkle"></span>
-          <h3 data-fr="Intelligence artificielle" data-en="Artificial intelligence">Intelligence artificielle</h3>
-          <p data-fr="Claude et ChatGPT au quotidien pour améliorer ma productivité et mes compétences" data-en="Claude and ChatGPT every day to boost my productivity and my skills">Claude et ChatGPT au quotidien pour améliorer ma productivité et mes compétences</p>
+          <h3 data-fr="IA" data-en="AI">IA</h3>
+          <p data-fr="Claude et ChatGPT au quotidien pour améliorer ma productivité et mes compétences, à l'aide d'agents, de skills et de connecteurs adaptés à mon travail" data-en="Claude and ChatGPT every day to boost my productivity and my skills, using agents, skills and connectors tailored to my work">Claude et ChatGPT au quotidien pour améliorer ma productivité et mes compétences, à l'aide d'agents, de skills et de connecteurs adaptés à mon travail</p>
         </div>
       </div>
     </article>
