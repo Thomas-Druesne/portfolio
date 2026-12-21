@@ -4,8 +4,8 @@
 // Au repos : la vraie photo (<img>) est affichée, nette.
 // Au survol : on bascule en fondu sur un canvas où la photo est
 // découpée en milliers de petits carreaux, chacun gardant le détail
-// net de la photo en pleine résolution. Seuls les carreaux poussés
-// par le curseur bougent (le reste de la photo reste net), puis ils
+// net de la photo en pleine résolution. Autour du curseur, les
+// carreaux s'agitent au hasard comme du sable qui grésille (le reste de la photo reste net), puis ils
 // reviennent en place avec un effet ressort. Au clic : explosion.
 // Une fois tous les grains revenus, on refond vers la photo nette.
 //
@@ -30,10 +30,11 @@
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- Réglages de l'effet ----------
-  var GRAIN    = 2;      // taille d'un carreau (px écran) — plus petit = plus fin
+  var GRAIN    = 3;      // taille d'un carreau (px écran) — plus petit = plus fin
   var SHIFT    = 0.5;    // déplacement (px) à partir duquel un carreau quitte sa place
-  var RADIUS   = 0.15;   // rayon d'influence du curseur (proportion de la largeur)
-  var PUSH     = 5;      // force de répulsion
+  var RADIUS   = 0.17;   // rayon d'influence du curseur (proportion de la largeur)
+  var PUSH     = 1.2;    // légère répulsion (le curseur ne creuse plus de trou net)
+  var JITTER   = 7;      // agitation aléatoire des grains : effet sable / grésillement
   var SPRING   = 0.06;   // force de rappel vers la position d'origine
   var FRICTION = 0.84;   // amortissement
 
@@ -225,9 +226,12 @@
         if (d2 < rad2 && d2 > 0.01) {
           var d = Math.sqrt(d2);
           var f = 1 - d / rad;
-          f = f * f * PUSH;
-          vx[i] += (dx / d) * f;
-          vy[i] += (dy / d) * f;
+          f = f * f;
+          // Chaque grain reçoit une petite poussée au hasard à chaque image :
+          // la zone survolée se disperse en poussière qui grésille,
+          // au lieu de s'ouvrir sur un disque vide.
+          vx[i] += (dx / d) * f * PUSH + (Math.random() - 0.5) * JITTER * f;
+          vy[i] += (dy / d) * f * PUSH + (Math.random() - 0.5) * JITTER * f;
         }
       }
 

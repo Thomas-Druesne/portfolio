@@ -90,7 +90,7 @@
   });
 
   // ==========================================================
-  // 1 bis. THÈME — dark par défaut, light au clic
+  // 1 bis. THÈME — light par défaut, dark au clic
   // (le thème enregistré est appliqué dès le <head> de chaque page)
   // ==========================================================
   var THEME_KEY = 'portfolio-theme';
@@ -201,18 +201,19 @@
 
   // Mots-clés → sujet (pour les questions tapées librement)
   var KEYWORDS = [
+    ['secret',      /projets? secrets?|secret projects?/],   // section cachée : uniquement par le chat
     ['projet-inzerty', /(inzerty|simulateur|simulator|\biae\b|éligibilité|eligibilit)/],
     ['projet-e2c',     /(e2c|seconde chance|second chance)/],
-    ['projet-amap',    /(amap|moreuil|panier|producteur|amapien)/],
-    ['projet-lien',    /(lien services?|le lien|conteneur|container|configurat|vitamine)/],
+    ['projet-confectio', /(confectio|couture|textile|sewing)/],
     ['projet-envie',   /envie nord/],
+    ['projet-mtg',     /(\bmtg\b|magic|european central)/],
     ['cv',          /\b(cv|resume|résumé|curriculum)\b/],
     ['contact',     /(contact|joindre|\bmail\b|e-?mail|écrire|ecrire|appeler|téléphone|telephone|recrut|embauch|\bhire\b|disponib|freelance|devis)/],
     ['book',        /(\bbook\b|graphi|\bprint|\blogo|affiche|branding|illustration)/],
     ['projets',     /(projet|project|réalisation|realisation|\bsites?\b|website|travaux|\bworks?\b|portfolio)/],
     ['competences', /(compétence|competence|skill|\bia\b|\bai\b|intelligence artificielle|\bagents?\b|automatisation|automation|sais[- ]tu faire|\bux\b|\bui\b|\bseo\b|référencement|referencement|design|intégration|integration|responsive)/],
     ['parcours',    /(parcours|expérience|experience|carrière|carriere|career|stage|alternance|\bjobs?\b|emploi|background|formation|diplôme|diplome|études|etudes|école|ecole|master)/],
-    ['outils',      /(outil|tool|logiciel|software|figma|adobe|photoshop|illustrator|indesign|premiere|wordpress|html|css|javascript|\bjs\b|chatgpt|claude|stitch)/],
+    ['outils',      /(outil|tool|logiciel|software|figma|adobe|photoshop|illustrator|indesign|premiere|wordpress|html|css|javascript|\bjs\b|chatgpt|claude|stitch|ai studio|figma make|canva)/],
     ['apropos',     /(qui es[- ]tu|who are you|\btoi\b|yourself|\babout\b|à propos|a propos|hobby|hobbies|passion|loisir|magic|riftbound|tcg|jeux? vidéo|jeux? video|video games?)/],
     ['hello',       /^(bonjour|salut|hello|hi|hey|coucou|yo)\b/]
   ];
@@ -262,10 +263,10 @@
   // Projets détaillés, dans l'ordre de présentation
   var PROJECTS = [
     { topic: 'projet-inzerty', name: 'Inzerty' },
-    { topic: 'projet-e2c',     name: 'E2C Grand-Lille' },
     { topic: 'projet-envie',   name: 'Envie Nord' },
-    { topic: 'projet-amap',    name: 'AMAP de Moreuil' },
-    { topic: 'projet-lien',    name: 'Le Lien Services' }
+    { topic: 'projet-confectio', name: 'Confectio' },
+    { topic: 'projet-e2c',     name: 'E2C Grand-Lille' },
+    { topic: 'projet-mtg',     name: 'MTG European Central' }
   ];
 
   // Boutons vers les projets pas encore ouverts dans cette conversation,
@@ -481,8 +482,10 @@
   }
 
   // Page d'accueil : routage par hash (#projets, #book…) — liens partageables + bouton retour
+  var SECRET = ['secret', 'projet-samara', 'projet-jungheinrich', 'projet-carto']; // + cartographie cachée pour l'instant
   function route() {
     var topic = location.hash.slice(1);
+    if (SECRET.indexOf(topic) !== -1) topic = ''; // pas d'accès direct par l'URL
     if (topic && answers.querySelector('article[data-topic="' + topic + '"]')) {
       openTopic(topic, true);
     } else if (!topic) {

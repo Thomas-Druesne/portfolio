@@ -6,12 +6,12 @@
   <title>Nouvelle conversation - Thomas Druesne</title>
   <meta name="description" content="Posez vos questions à Thomas Druesne, Webdesigner UX &amp; Intégrateur WordPress : projets, compétences, parcours, book graphique, contact." />
   <link rel="icon" type="image/png" href="img/favicon.png" />
-  <!-- Thème : appliqué avant l'affichage pour éviter un flash (dark par défaut) -->
-  <script>try { if (localStorage.getItem("portfolio-theme") === "light") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
+  <!-- Thème : appliqué avant l'affichage pour éviter un flash (light par défaut) -->
+  <script>try { if (localStorage.getItem("portfolio-theme") !== "dark") document.documentElement.dataset.theme = "light"; } catch (e) {}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&amp;display=swap" />
-  <link rel="stylesheet" href="css/app.css?v=40" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&amp;family=Josefin+Sans:wght@700&amp;display=swap" />
+  <link rel="stylesheet" href="css/app.css?v=43" />
 </head>
 <body data-page="chat">
 
@@ -32,7 +32,7 @@
         <a href="chat.html" class="icon-btn" id="chat-new" data-action="new" aria-label="Nouvelle conversation" data-fr-aria="Nouvelle conversation" data-en-aria="New chat">
           <span class="ico" data-icon="newchat"></span>
         </a>
-        <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Passer en mode clair">
+        <button class="icon-btn theme-btn" id="theme-btn" type="button" aria-label="Passer en mode sombre">
           <span class="ico ico-sun" data-icon="sun"></span>
           <span class="ico ico-moon" data-icon="moon"></span>
         </button>
@@ -75,12 +75,12 @@
     </main>
   </div>
 
-  <script src="js/layout.js?v=40"></script>
-  <script src="js/answers.js?v=40"></script>
-  <script src="js/icons.js?v=40"></script>
-  <script src="js/app.js?v=40"></script>
-  <script src="js/sfx.js?v=40"></script>
-  <script src="js/dice.js?v=40"></script>
-  <script src="js/blackjack.js?v=40"></script>
+  <script src="js/layout.js?v=41"></script>
+  <script src="js/answers.js?v=45"></script>
+  <script src="js/icons.js?v=41"></script>
+  <script src="js/app.js?v=44"></script>
+  <script src="js/sfx.js?v=41"></script>
+  <script src="js/dice.js?v=41"></script>
+  <script src="js/blackjack.js?v=41"></script>
 </body>
 </html>
