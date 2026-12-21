@@ -482,7 +482,7 @@
   }
 
   // Page d'accueil : routage par hash (#projets, #book…) — liens partageables + bouton retour
-  var SECRET = ['secret', 'projet-samara', 'projet-jungheinrich', 'projet-carto']; // + cartographie cachée pour l'instant
+  var SECRET = ['secret', 'projet-samara', 'projet-jungheinrich', 'projet-carto'];
   function route() {
     var topic = location.hash.slice(1);
     if (SECRET.indexOf(topic) !== -1) topic = ''; // pas d'accès direct par l'URL

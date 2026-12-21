@@ -453,7 +453,7 @@
         <a href="https://www.figma.com/design/ZJMCNpDYgRYGVdE1h2JvsT/Jungheinrich--Incentive-Box----Inzerty---2026?node-id=0-1&amp;t=TiLUt3yDGuixaEo0-1" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="monitor"></span><span data-fr="Voir la maquette desktop" data-en="View the desktop mockup">Voir la maquette desktop</span></a>
       </div>
     </article>
-    <!-- PROJET — Cartographie interactive Groupe Vitamine T (CACHÉ pour l'instant : ni carte, ni lien, ni URL) -->
+    <!-- PROJET — Cartographie interactive Groupe Vitamine T (secret) -->
     <article data-topic="projet-carto" data-q-fr="Parle-moi de la cartographie interactive" data-q-en="Tell me about the interactive map">
       <h2 class="project-title" data-fr="Cartographie interactive du Groupe Vitamine T" data-en="Groupe Vitamine T interactive map">Cartographie interactive du Groupe Vitamine T</h2>
       <figure class="project-shot project-shot--fit"><img src="img/img_projet_cartographie.png" alt="Cartographie interactive Groupe Vitamine T" /></figure>
@@ -512,7 +512,7 @@
         <a href="https://thomas-druesne.github.io/mtg_european_central/" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="code"></span><span data-fr="Voir le prototype" data-en="View the prototype">Voir le prototype</span></a>
       </div>
     </article>
-    <!-- PROJETS SECRETS (Samara, Jungheinrich) — n'apparaissent que si l'on demande « projet secret » dans le chat -->
+    <!-- PROJETS SECRETS (Samara, Jungheinrich, Cartographie) — n'apparaissent que si l'on demande « projet secret » dans le chat -->
     <article data-topic="secret">
       <p data-fr="Bon, d'accord… mais faites vite, je n'ai pas beaucoup de temps !" data-en="Well, alright… but be quick, I don't have much time!">Bon, d'accord… mais faites vite, je n'ai pas beaucoup de temps !</p>
       <div class="project-grid">
@@ -525,6 +525,11 @@
           <span class="project-scope" data-fr="Projet secret" data-en="Secret project">Projet secret</span>
           <span class="project-logo project-logo--color"><img class="logo-on-dark" src="img/logo_jungheinrich_blanc.png" alt="Logo Jungheinrich" /><img class="logo-on-light" src="img/logo_jungheinrich.png" alt="" /></span>
           <span class="project-meta"><strong data-fr="Incentive Box Jungheinrich" data-en="Jungheinrich Incentive Box">Incentive Box Jungheinrich</strong><small data-fr="Maquettage/Prototypage/UI UX Design" data-en="Mockup/Prototyping/UI UX Design">Maquettage/Prototypage/UI UX Design</small></span>
+        </button>
+        <button type="button" class="project-card" data-topic="projet-carto">
+          <span class="project-scope" data-fr="Projet secret" data-en="Secret project">Projet secret</span>
+          <span class="project-logo project-logo--color"><img class="logo-on-dark" src="img/logo_cartographie_blanc.png" alt="Logo Cartographie interactive" /><img class="logo-on-light" src="img/logo_cartographie_sombre.png" alt="" /></span>
+          <span class="project-meta"><strong data-fr="Cartographie interactive du Groupe Vitamine T" data-en="Groupe Vitamine T interactive map">Cartographie interactive du Groupe Vitamine T</strong><small data-fr="UI UX Design/Développement front" data-en="UI UX Design/Front-end development">UI UX Design/Développement front</small></span>
         </button>
       </div>
     </article>
