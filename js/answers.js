@@ -46,8 +46,23 @@
       <div class="project-grid">
         <button type="button" class="project-card" data-topic="projet-mtg">
           <span class="project-scope project-scope--perso" data-fr="Projet perso" data-en="Personal project">Projet perso</span>
-          <span class="project-logo"><span class="project-wordmark">MTG European Central</span></span>
+          <span class="project-logo project-logo--color"><img class="logo-on-dark" src="img/logo_mtg_blanc.svg" alt="Logo MTG European Central" /><img class="logo-on-light" src="img/logo_mtg_sombre.svg" alt="" /></span>
           <span class="project-meta"><strong>MTG European Central</strong><small data-fr="UI UX Design/Développement front" data-en="UI UX Design/Front-end development">UI UX Design/Développement front</small></span>
+        </button>
+        <button type="button" class="project-card" data-topic="projet-cards">
+          <span class="project-scope project-scope--perso" data-fr="Projet perso" data-en="Personal project">Projet perso</span>
+          <span class="project-logo project-logo--color"><img src="img/logo_cards_collector.webp" alt="Logo Cards Collector" /></span>
+          <span class="project-meta"><strong>Cards Collector</strong><small data-fr="UI UX Design/Développement front" data-en="UI UX Design/Front-end development">UI UX Design/Développement front</small></span>
+        </button>
+        <button type="button" class="project-card" data-topic="projet-poker">
+          <span class="project-scope project-scope--perso" data-fr="Projet perso" data-en="Personal project">Projet perso</span>
+          <span class="project-logo project-logo--color"><img src="img/logo_poker_coaching.webp" alt="Logo Poker Coaching" /></span>
+          <span class="project-meta"><strong>Poker Coaching</strong><small data-fr="UI UX Design/Développement front" data-en="UI UX Design/Front-end development">UI UX Design/Développement front</small></span>
+        </button>
+        <button type="button" class="project-card" data-topic="projet-blackjack">
+          <span class="project-scope project-scope--perso" data-fr="Projet perso" data-en="Personal project">Projet perso</span>
+          <span class="project-logo project-logo--color"><img src="img/logo_blackjack_coaching.webp" alt="Logo Blackjack Coaching" /></span>
+          <span class="project-meta"><strong>Blackjack Coaching</strong><small data-fr="UI UX Design/Développement front" data-en="UI UX Design/Front-end development">UI UX Design/Développement front</small></span>
         </button>
       </div>
       <p data-fr="Envie d'en voir davantage ? Mon book graphique regroupe aussi mes créations print et identités visuelles." data-en="Want to see more? My graphic portfolio also gathers my print work and visual identities.">Envie d'en voir davantage ? Mon book graphique regroupe aussi mes créations print et identités visuelles.</p>
@@ -494,7 +509,7 @@
     <!-- PROJET PERSO — MTG European Central (vignette et logo à venir) -->
     <article data-topic="projet-mtg" data-q-fr="Parle-moi de MTG European Central" data-q-en="Tell me about MTG European Central">
       <h2 class="project-title">MTG European Central</h2>
-      <figure class="project-shot project-shot--fit"><span class="project-wordmark project-wordmark--big">MTG European Central</span></figure>
+      <figure class="project-shot project-shot--fit project-shot--wide"><img src="img/logo_mtg_sombre.svg" alt="Logo MTG European Central" /></figure>
       <p class="project-desc" data-fr-html="Je suis <strong>joueur de Magic: The Gathering</strong>, et j'ai toujours rêvé d'un site qui <strong>regroupe tous les outils dont un joueur a besoin</strong> quand il joue à Magic. MTG European Central rassemble donc en un seul endroit une base de données de cartes, le métagame, les articles, les règles du jeu, les spoilers, les tournois et decklists, ainsi qu'un espace pour gérer sa collection et ses decks. Le tout est sécurisé." data-en-html="I am a <strong>Magic: The Gathering player</strong>, and I have always dreamed of a website that <strong>brings together every tool a player needs</strong> when playing Magic. MTG European Central gathers in one place a card database, the metagame, articles, the game rules, spoilers, tournaments and decklists, as well as a space to manage your collection and decks. Everything is secured.">Je suis <strong>joueur de Magic: The Gathering</strong>, et j'ai toujours rêvé d'un site qui <strong>regroupe tous les outils dont un joueur a besoin</strong> quand il joue à Magic. MTG European Central rassemble donc en un seul endroit une base de données de cartes, le métagame, les articles, les règles du jeu, les spoilers, les tournois et decklists, ainsi qu'un espace pour gérer sa collection et ses decks. Le tout est sécurisé.</p>
       <p class="project-desc project-highlight" data-fr-html="C'est mon <strong>tout premier projet réalisé entièrement avec l'IA</strong>, ou du moins en très grande partie, avec Claude. Le but était de voir ce dont l'IA était capable, et surtout d'apprendre à <strong>structurer un gros projet avec l'IA</strong>. Je continue de le mettre à jour et de l'alimenter régulièrement." data-en-html="It is my <strong>very first project built entirely with AI</strong>, or at least to a very large extent, with Claude. The goal was to see what AI was capable of, and above all to learn how to <strong>structure a large project with AI</strong>. I keep updating it and adding to it regularly.">C'est mon <strong>tout premier projet réalisé entièrement avec l'IA</strong>, ou du moins en très grande partie, avec Claude. Le but était de voir ce dont l'IA était capable, et surtout d'apprendre à <strong>structurer un gros projet avec l'IA</strong>. Je continue de le mettre à jour et de l'alimenter régulièrement.</p>
       <div class="project-details">
@@ -510,6 +525,102 @@
       </div>
       <div class="answer-actions">
         <a href="https://thomas-druesne.github.io/mtg_european_central/" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="code"></span><span data-fr="Voir le prototype" data-en="View the prototype">Voir le prototype</span></a>
+      </div>
+    </article>
+    <!-- PROJET PERSO — Cards Collector -->
+    <article data-topic="projet-cards" data-q-fr="Parle-moi de Cards Collector" data-q-en="Tell me about Cards Collector">
+      <h2 class="project-title">Cards Collector</h2>
+      <figure class="project-shot project-shot--fit"><img src="img/logo_cards_collector.webp" alt="Logo Cards Collector" /></figure>
+      <p class="project-desc" data-fr-html="Cards Collector est une application pour <strong>gérer sa collection de cartes</strong> Magic: The Gathering et Riftbound. On ajoute une carte en tapant son nom, en donnant son extension et son numéro, ou simplement <strong>à la voix</strong>, puis on suit la valeur de sa collection." data-en-html="Cards Collector is an application to <strong>manage your card collection</strong> for Magic: The Gathering and Riftbound. You add a card by typing its name, by giving its set and number, or simply <strong>by voice</strong>, then you follow the value of your collection.">Cards Collector est une application pour <strong>gérer sa collection de cartes</strong> Magic: The Gathering et Riftbound. On ajoute une carte en tapant son nom, en donnant son extension et son numéro, ou simplement <strong>à la voix</strong>, puis on suit la valeur de sa collection.</p>
+      <p class="project-desc project-highlight" data-fr-html="Conçue avec l'aide de l'IA, elle existe en application de bureau et en <strong>démo jouable dans le navigateur</strong>, sans rien installer." data-en-html="Designed with the help of AI, it exists as a desktop application and as a <strong>demo that runs in the browser</strong>, with nothing to install.">Conçue avec l'aide de l'IA, elle existe en application de bureau et en <strong>démo jouable dans le navigateur</strong>, sans rien installer.</p>
+      <div class="project-details">
+        <div>
+          <h3><span class="ico" data-icon="gear"></span><span data-fr="Technicité" data-en="Technical skills">Technicité</span></h3>
+          <ul class="detail-list">
+            <li data-fr="Recherche de cartes en français et en anglais" data-en="Card search in French and English">Recherche de cartes en français et en anglais</li>
+            <li data-fr="Reconnaissance vocale" data-en="Voice recognition">Reconnaissance vocale</li>
+            <li data-fr="Suivi des prix" data-en="Price tracking">Suivi des prix</li>
+            <li data-fr="Export CSV" data-en="CSV export">Export CSV</li>
+            <li data-fr="UI/UX" data-en="UI/UX">UI/UX</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span class="ico" data-icon="wrench"></span><span data-fr="Outils" data-en="Tools">Outils</span></h3>
+          <ul class="detail-list detail-list--tools">
+            <li><img src="img/picto_claude.png" alt="" />Claude</li>
+            <li><img src="img/picto_chatgpt.png" alt="" />ChatGPT</li>
+            <li><img src="img/picto_html.png" alt="" />HTML</li>
+            <li><img src="img/picto_css.png" alt="" />CSS</li>
+            <li><img src="img/picto_js.png" alt="" />JavaScript</li>
+          </ul>
+        </div>
+      </div>
+      <div class="answer-actions">
+        <a href="https://thomas-druesne.github.io/cards-collector/" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="code"></span><span data-fr="Voir la démo" data-en="View the demo">Voir la démo</span></a>
+      </div>
+    </article>
+    <!-- PROJET PERSO — Poker Coaching -->
+    <article data-topic="projet-poker" data-q-fr="Parle-moi de Poker Coaching" data-q-en="Tell me about Poker Coaching">
+      <h2 class="project-title">Poker Coaching</h2>
+      <figure class="project-shot project-shot--fit"><img src="img/logo_poker_coaching.webp" alt="Logo Poker Coaching" /></figure>
+      <p class="project-desc" data-fr-html="Poker Coaching est un <strong>jeu de poker Texas Hold'em</strong> à quatre joueurs, dans l'ambiance d'un club de jazz des années 60. On y affronte trois adversaires gérés par l'ordinateur, sur quatre niveaux de difficulté." data-en-html="Poker Coaching is a four-player <strong>Texas Hold'em poker game</strong>, set in a 1960s jazz club. You face three computer-controlled opponents, across four difficulty levels.">Poker Coaching est un <strong>jeu de poker Texas Hold'em</strong> à quatre joueurs, dans l'ambiance d'un club de jazz des années 60. On y affronte trois adversaires gérés par l'ordinateur, sur quatre niveaux de difficulté.</p>
+      <p class="project-desc project-highlight" data-fr-html="Sa particularité : un <strong>coach analyse chaque décision</strong> à la fin de la main et explique ce qu'il aurait fallu faire. Le jeu a été réalisé avec l'aide de l'IA." data-en-html="What makes it special: a <strong>coach reviews every decision</strong> at the end of the hand and explains what you should have done. The game was made with the help of AI.">Sa particularité : un <strong>coach analyse chaque décision</strong> à la fin de la main et explique ce qu'il aurait fallu faire. Le jeu a été réalisé avec l'aide de l'IA.</p>
+      <div class="project-details">
+        <div>
+          <h3><span class="ico" data-icon="gear"></span><span data-fr="Technicité" data-en="Technical skills">Technicité</span></h3>
+          <ul class="detail-list">
+            <li data-fr="Moteur de jeu" data-en="Game engine">Moteur de jeu</li>
+            <li data-fr="Adversaires virtuels" data-en="Virtual opponents">Adversaires virtuels</li>
+            <li data-fr="Coach et analyse des décisions" data-en="Coach and decision analysis">Coach et analyse des décisions</li>
+            <li data-fr="Animations et musique générée en direct" data-en="Animations and music generated live">Animations et musique générée en direct</li>
+            <li data-fr="UI/UX" data-en="UI/UX">UI/UX</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span class="ico" data-icon="wrench"></span><span data-fr="Outils" data-en="Tools">Outils</span></h3>
+          <ul class="detail-list detail-list--tools">
+            <li><img src="img/picto_claude.png" alt="" />Claude</li>
+            <li><img src="img/picto_chatgpt.png" alt="" />ChatGPT</li>
+            <li><img src="img/picto_html.png" alt="" />HTML</li>
+            <li><img src="img/picto_css.png" alt="" />CSS</li>
+            <li><img src="img/picto_js.png" alt="" />JavaScript</li>
+          </ul>
+        </div>
+      </div>
+      <div class="answer-actions">
+        <a href="https://thomas-druesne.github.io/poker-coaching/" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="code"></span><span data-fr="Voir la démo" data-en="View the demo">Voir la démo</span></a>
+      </div>
+    </article>
+    <!-- PROJET PERSO — Blackjack Coaching -->
+    <article data-topic="projet-blackjack" data-q-fr="Parle-moi de Blackjack Coaching" data-q-en="Tell me about Blackjack Coaching">
+      <h2 class="project-title">Blackjack Coaching</h2>
+      <figure class="project-shot project-shot--fit"><img src="img/logo_blackjack_coaching.webp" alt="Logo Blackjack Coaching" /></figure>
+      <p class="project-desc" data-fr-html="Blackjack Coaching est un <strong>jeu de blackjack</strong> pour apprendre à bien jouer, seul ou avec jusqu'à trois joueurs virtuels à la table. Quatre niveaux permettent de progresser, de la stratégie de base au comptage des cartes." data-en-html="Blackjack Coaching is a <strong>blackjack game</strong> for learning to play well, alone or with up to three virtual players at the table. Four levels let you progress, from basic strategy to card counting.">Blackjack Coaching est un <strong>jeu de blackjack</strong> pour apprendre à bien jouer, seul ou avec jusqu'à trois joueurs virtuels à la table. Quatre niveaux permettent de progresser, de la stratégie de base au comptage des cartes.</p>
+      <p class="project-desc project-highlight" data-fr-html="Après chaque manche, un <strong>coach passe en revue les décisions</strong> du joueur, indique ce que coûte une erreur et montre le bon coup. Le jeu a été réalisé avec l'aide de l'IA." data-en-html="After each round, a <strong>coach goes over the player's decisions</strong>, shows what a mistake costs and gives the right move. The game was made with the help of AI.">Après chaque manche, un <strong>coach passe en revue les décisions</strong> du joueur, indique ce que coûte une erreur et montre le bon coup. Le jeu a été réalisé avec l'aide de l'IA.</p>
+      <div class="project-details">
+        <div>
+          <h3><span class="ico" data-icon="gear"></span><span data-fr="Technicité" data-en="Technical skills">Technicité</span></h3>
+          <ul class="detail-list">
+            <li data-fr="Moteur de jeu" data-en="Game engine">Moteur de jeu</li>
+            <li data-fr="Stratégie de base et comptage" data-en="Basic strategy and card counting">Stratégie de base et comptage</li>
+            <li data-fr="Coach et analyse des décisions" data-en="Coach and decision analysis">Coach et analyse des décisions</li>
+            <li data-fr="Animations et musique générée en direct" data-en="Animations and music generated live">Animations et musique générée en direct</li>
+            <li data-fr="UI/UX" data-en="UI/UX">UI/UX</li>
+          </ul>
+        </div>
+        <div>
+          <h3><span class="ico" data-icon="wrench"></span><span data-fr="Outils" data-en="Tools">Outils</span></h3>
+          <ul class="detail-list detail-list--tools">
+            <li><img src="img/picto_claude.png" alt="" />Claude</li>
+            <li><img src="img/picto_chatgpt.png" alt="" />ChatGPT</li>
+            <li><img src="img/picto_html.png" alt="" />HTML</li>
+            <li><img src="img/picto_css.png" alt="" />CSS</li>
+            <li><img src="img/picto_js.png" alt="" />JavaScript</li>
+          </ul>
+        </div>
+      </div>
+      <div class="answer-actions">
+        <a href="https://thomas-druesne.github.io/blackjack-coaching/" class="btn btn-accent" target="_blank" rel="noopener"><span class="ico" data-icon="code"></span><span data-fr="Voir la démo" data-en="View the demo">Voir la démo</span></a>
       </div>
     </article>
     <!-- PROJETS SECRETS (Samara, Jungheinrich, Cartographie) — n'apparaissent que si l'on demande « projet secret » dans le chat -->

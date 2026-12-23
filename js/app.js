@@ -206,6 +206,9 @@
     ['projet-e2c',     /(e2c|seconde chance|second chance)/],
     ['projet-confectio', /(confectio|couture|textile|sewing)/],
     ['projet-envie',   /envie nord/],
+    ['projet-cards',   /cards? collector/],
+    ['projet-poker',   /poker/],
+    ['projet-blackjack', /black ?jack/],
     ['projet-mtg',     /(\bmtg\b|magic|european central)/],
     ['cv',          /\b(cv|resume|résumé|curriculum)\b/],
     ['contact',     /(contact|joindre|\bmail\b|e-?mail|écrire|ecrire|appeler|téléphone|telephone|recrut|embauch|\bhire\b|disponib|freelance|devis)/],
@@ -266,7 +269,10 @@
     { topic: 'projet-envie',   name: 'Envie Nord' },
     { topic: 'projet-confectio', name: 'Confectio' },
     { topic: 'projet-e2c',     name: 'E2C Grand-Lille' },
-    { topic: 'projet-mtg',     name: 'MTG European Central' }
+    { topic: 'projet-mtg',     name: 'MTG European Central' },
+    { topic: 'projet-cards',   name: 'Cards Collector' },
+    { topic: 'projet-poker',   name: 'Poker Coaching' },
+    { topic: 'projet-blackjack', name: 'Blackjack Coaching' }
   ];
 
   // Boutons vers les projets pas encore ouverts dans cette conversation,

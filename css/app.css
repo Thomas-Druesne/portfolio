@@ -1402,6 +1402,3 @@ html[lang="en"] #lang-btn .flag-en { display: none; }
 /* ----- Projets : groupes « pro » puis « perso » ----- */
 .msg-bot .project-group { margin: 1.5rem 0 0.75rem; font-size: 1rem; font-weight: 700; color: var(--primary); }
 .msg-bot .project-group:first-of-type { margin-top: 1rem; }
-/* Nom du projet à la place d'un logo (en attendant le vrai visuel) */
-.project-wordmark { font-weight: 800; font-size: 1.6rem; line-height: 1.15; text-align: center; color: var(--primary); }
-.project-wordmark--big { font-size: 3rem; padding: 2rem; }
